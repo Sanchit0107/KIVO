@@ -1,0 +1,4 @@
+]633;CServing HTTP on :: port 8000 (http://[::]:8000/) ...
+
+Keyboard interrupt received, exiting.
+]0;C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe\

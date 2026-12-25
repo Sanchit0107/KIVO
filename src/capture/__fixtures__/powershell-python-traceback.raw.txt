@@ -1,0 +1,5 @@
+]633;CTraceback (most recent call last):
+  File "<string>", line 1, in <module>
+    raise Exception('KIVO test error')
+Exception: KIVO test error
+]0;C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe\

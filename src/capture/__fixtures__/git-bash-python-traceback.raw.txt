@@ -1,0 +1,4 @@
+]633;CTraceback (most recent call last):
+  File "<string>", line 1, in <module>
+    raise Exception('KIVO test error')
+Exception: KIVO test error

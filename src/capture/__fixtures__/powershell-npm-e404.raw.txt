@@ -1,0 +1,9 @@
+]633;C]0;npm\]0;npm install nosuchpkg-xyz\[1mnpm[22m [31merror[39m [94mcode[39m E404
+[1mnpm[22m [31merror[39m [94m404[39m Not Found - GET https://registry.npmjs.org/nosuchpkg-xyz - Not found
+[1mnpm[22m [31merror[39m [94m404[39m
+[1mnpm[22m [31merror[39m [94m404[39m  The requested resource 'nosuchpkg-xyz@*' could not be found or you do not have permission to access it.
+[1mnpm[22m [31merror[39m [94m404[39m
+[1mnpm[22m [31merror[39m [94m404[39m Note that you can also install from a
+[1mnpm[22m [31merror[39m [94m404[39m tarball, folder, http url, or git url.
+[1mnpm[22m [31merror[39m A complete log of this run can be found in: C:\Users\sanch\AppData\Local\npm-cache\_logs\2026-12-25T06_28_36_656Z-debug-0.log
+]0;C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe\
